@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MEHBOOB's World</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  <header>
+    <img src="mehboob.jpg" alt="MEHBOOB's photo" class="profile-img">
+    <h1>Welcome to MEHBOOB's World</h1>
+    <p>I love technology, coding, and creating cool stuff!</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>I'm a student in Class 11, passionate about computers and Python programming. I enjoy building websites and exploring new tech tools.</p>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <ul>
+      <li><a href="#">💻 Personal Website</a></li>
+      <li><a href="#">🐍 Python Scripts</a></li>
+      <li><a href="#">🌐 HTML Templates</a></li>
+    </ul>
+  </section>
+
+<section>
+  <h2>Skills</h2>
+  <ul>
+    <li>✅ HTML & CSS</li>
+    <li>✅ Python Programming</li>
+    <li>✅ Git & GitHub</li>
+    <li>✅ Website Testing</li>
+    <li>✅ Responsive Design</li>
+  </ul>
+</section>
+ 
+ <section>
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:mehboobchoudhary300@gmail.com">mehboobchoudhary300@gmail.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/pvt.mehboob_" target="_blank">@pvt.mehboob_</a></p>
+  </section>
+<script>
+  const sections = document.querySelectorAll("section");
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+      }
+    });
+  });
+
+  sections.forEach(section => {
+    observer.observe(section);
+  });
+</script>
+  <footer>
+    <p>Made with ❤️ by MEHBOOB</p>
+  </footer>
+
+</body>
+</html>
